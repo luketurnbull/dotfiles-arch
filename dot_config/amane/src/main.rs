@@ -5,8 +5,7 @@ use amane::*;
 
 fn main() {
     App::new()
-        .window_per_monitor(bar::view)
         .ipc("toggle-launcher", launcher::toggle)
-        .window(launcher::view)
+        .window_per_monitor(bar::view)
         .run();
 }

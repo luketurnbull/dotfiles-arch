@@ -36,7 +36,7 @@ fn button(workspace: &Workspace) -> Rectangle {
     }
 
     if workspace.windows() > 0 {
-        return rect.fill("#00000088");
+        return rect.fill("#00000077").opacity(0.8);
     }
 
     return rect.opacity(0.0);

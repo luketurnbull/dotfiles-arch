@@ -24,6 +24,8 @@ impl Service for Clock {
 
         let changed = time != self.time;
 
+        self.time = time;
+
         changed
     }
 }

@@ -1,7 +1,7 @@
 # Hyprland
 
 Config: `dot_config/hypr/` → `~/.config/hypr/`. **Lua DSL** (`hl.*` API), entry `hyprland.lua`.
-`dot_luarc.json` → `~/.config/hypr/.luarc.json` points lua-language-server at `/usr/share/hypr/stubs` for `hl.*` completions.
+`dot_config/hypr/dot_luarc.json` → `~/.config/hypr/.luarc.json` points lua-language-server at `/usr/share/hypr/stubs` for `hl.*` completions. The source-only `dot_config/hypr/.luarc.json` mirrors it so LuaLS also works when editing chezmoi sources directly.
 
 ## Layout
 
