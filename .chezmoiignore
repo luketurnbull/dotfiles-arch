@@ -2,3 +2,6 @@ AGENTS.md
 README.md
 docs/
 keyboards/
+dot_config/amane/Cargo.toml
+dot_config/amane/Cargo.lock
+dot_config/amane/.cargo

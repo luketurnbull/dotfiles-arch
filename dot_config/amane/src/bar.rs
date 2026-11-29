@@ -1,5 +1,5 @@
 mod left;
-mod right;
+mod middle;
 
 use amane::{
     Align, Full, Justify, Layer, LayerWindow, Monitor, Parent, Rectangle, Row, Vertical, Zone,
@@ -16,18 +16,18 @@ pub fn view(_: &Monitor) -> LayerWindow {
             .width(Parent)
             .height(Parent)
             .align_child(Align::Center, Align::Center)
-            .child(right::view()),
+            .child(middle::view()),
         Rectangle::new().width(Parent).height(Parent)
     ];
 
     LayerWindow::new()
         .width(Full)
-        .height(28.0)
+        .height(32.0)
         .margin(amane::Margin {
-            top: 10,
+            top: 4,
             right: 5,
-            bottom: 8,
-            left: 6,
+            bottom: 2,
+            left: 5,
         })
         .space(Zone::Reserve)
         .layer(Layer::Top)

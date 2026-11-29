@@ -1,6 +1,6 @@
 use amane::{
-    Center, Color, Radius, Rectangle, Row, Service, Text, Weight::Bold, Widget, Workspace,
-    Workspaces,
+    Center, Color, Radius, Rectangle, Row, Service, Size::Parent, Text, Weight::Bold, Widget,
+    Workspace, Workspaces,
 };
 
 pub fn view() -> Row {
@@ -20,10 +20,10 @@ fn button(workspace: &Workspace) -> Rectangle {
 
     let rect = Rectangle::new()
         .width(32.0)
-        .height(28.0)
+        .height(Parent)
         .align_child(Center, Center)
-        .fill("000000")
-        .blur(200.0)
+        .fill("#000000")
+        .blur(20.0)
         .radius(Radius::Full)
         .on_click(move |_| Workspaces::focus(id))
         .child(
