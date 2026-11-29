@@ -32,7 +32,7 @@ pub fn view() -> LayerWindow {
                 .width(Parent)
                 .height(Parent)
                 .radius(14.0)
-                .fill("#000000aa"),
+                .fill("#00000066"),
         )
 }
 

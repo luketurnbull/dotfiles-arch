@@ -24,7 +24,7 @@ pub fn view(_: &Monitor) -> LayerWindow {
         .width(Full)
         .height(32.0)
         .margin(amane::Margin {
-            top: 4,
+            top: 2,
             right: 5,
             bottom: 2,
             left: 5,

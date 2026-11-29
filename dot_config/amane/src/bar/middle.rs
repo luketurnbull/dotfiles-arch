@@ -49,7 +49,6 @@ pub fn view() -> Rectangle {
         .height(Parent)
         .align_child(Center, Center)
         .fill("#000000CC")
-        .blur(20.0)
         .radius(Radius::Full)
         .child(Row::new(children).gap(25.0));
 

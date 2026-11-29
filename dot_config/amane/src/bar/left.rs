@@ -32,11 +32,11 @@ fn button(workspace: &Workspace) -> Rectangle {
         );
 
     if workspace.focused() {
-        return rect.fill("#000000EE");
+        return rect.fill("#000000CC");
     }
 
     if workspace.windows() > 0 {
-        return rect.fill("00000099").opacity(0.4);
+        return rect.fill("#00000088");
     }
 
     return rect.opacity(0.0);

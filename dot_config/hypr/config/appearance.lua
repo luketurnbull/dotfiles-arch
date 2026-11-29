@@ -2,16 +2,17 @@ local themeBorders = require("lib.theme")
 
 local horizontalGap = 362
 local normalGap = 5
+local top = 0
 
 local recordingGaps = {
-	top = 3,
+	top = top,
 	bottom = normalGap,
 	left = horizontalGap,
 	right = horizontalGap,
 }
 
 local noneRecordingGaps = {
-	top = 3,
+	top = top,
 	bottom = normalGap,
 	left = normalGap,
 	right = normalGap,
