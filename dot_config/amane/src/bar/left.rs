@@ -22,8 +22,6 @@ fn button(workspace: &Workspace) -> Rectangle {
         .width(32.0)
         .height(Parent)
         .align_child(Center, Center)
-        .fill("#000000")
-        .blur(20.0)
         .radius(Radius::Full)
         .on_click(move |_| Workspaces::focus(id))
         .child(
@@ -34,11 +32,11 @@ fn button(workspace: &Workspace) -> Rectangle {
         );
 
     if workspace.focused() {
-        return rect.opacity(0.9);
+        return rect.fill("#000000EE");
     }
 
     if workspace.windows() > 0 {
-        return rect.opacity(0.5);
+        return rect.fill("00000099").opacity(0.4);
     }
 
     return rect.opacity(0.0);

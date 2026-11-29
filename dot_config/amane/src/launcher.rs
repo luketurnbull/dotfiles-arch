@@ -12,8 +12,10 @@ impl Service for Launcher {
     }
 
     fn interval() -> Duration {
-        Duration::from_secs(1000)
+        Duration::from_secs(10000)
     }
+
+    fn listen() {}
 }
 
 pub fn view() -> LayerWindow {
@@ -22,12 +24,15 @@ pub fn view() -> LayerWindow {
     LayerWindow::new()
         .width(400.0)
         .height(300.0)
+        .namespace("amane-launcher")
         .visible(launcher.open)
+        .anchor_vertical(amane::Vertical::Top)
         .child(
             Rectangle::new()
                 .width(Parent)
                 .height(Parent)
-                .fill("#FF000055"),
+                .radius(14.0)
+                .fill("#000000aa"),
         )
 }
 

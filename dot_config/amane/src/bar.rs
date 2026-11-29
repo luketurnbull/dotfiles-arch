@@ -30,6 +30,7 @@ pub fn view(_: &Monitor) -> LayerWindow {
             left: 5,
         })
         .space(Zone::Reserve)
+        .namespace("amane-bar")
         .layer(Layer::Top)
         .anchor_vertical(Vertical::Top)
         .child(Row::new(columns).justify(Justify::Center))

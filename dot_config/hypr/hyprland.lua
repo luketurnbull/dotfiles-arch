@@ -12,6 +12,18 @@ hl.window_rule({
 	suppress_event = "maximize",
 })
 
+hl.layer_rule({
+	match = { namespace = "^amane-bar$" },
+	blur = true,
+	ignore_alpha = 0.2,
+})
+
+hl.layer_rule({
+	match = { namespace = "^amane-launcher$" },
+	blur = true,
+	ignore_alpha = 0.2,
+})
+
 for _, workspace in ipairs(variables.workspaces) do
 	hl.workspace_rule({
 		workspace = workspace,
