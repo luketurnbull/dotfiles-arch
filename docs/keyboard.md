@@ -23,9 +23,10 @@ emits a virtual keyboard that Hyprland sees as a normal device.
 ## Layout
 
 Standard QWERTY with home-row mods mirroring the Piantor's Vial settings, plus
-Caps Lock mapped to Escape and Space held for the numbers/symbols layer. Tap a
-home-row key normally or hold it for its modifier. Tapping term 200ms, plain
-tap-hold (no permissive hold / flow tap).
+Caps Lock mapped to Escape, Space held for navigation, and Left Alt held for
+the numbers/symbols layer. Space taps to Space; Left Alt taps to Tab, replacing
+normal Left Alt output. Tap a home-row key normally or hold it for its modifier.
+Tapping term 200ms, plain tap-hold (no permissive hold / flow tap).
 
 | Tap | Hold | Tap | Hold |
 |---|---|---|---|
@@ -34,7 +35,7 @@ tap-hold (no permissive hold / flow tap).
 | `D` | Left Super | `L` | Right Alt |
 | `F` | Left Ctrl | `;` | Right Shift |
 
-Tap Space normally or hold it for the Piantor's numbers/symbols layer (Vial
+Tap Left Alt for Tab or hold it for the Piantor's numbers/symbols layer (Vial
 layer 1). The layer uses Piantor-relative positions:
 
 ```text
@@ -44,8 +45,15 @@ N M , . / RightShift         →  \ { } [ ] |
 ```
 
 `[` and RightShift represent the Piantor's outer top/bottom keys only while
-Space is held; their base behavior is unchanged. Every other base-layer key
+Left Alt is held; their base behavior is unchanged. Every other base-layer key
 passes through unchanged, including Enter, Backspace, and apostrophe.
+
+Tap Space normally or hold it for the Piantor's Navigation layer (Vial layer 2):
+
+- `Tab Q W E R T` → `F1`–`F6`
+- `Y U I O P [` → `F7`–`F12`
+- `H J K L` → `Left`, `Down`, `Up`, `Right`
+- All other keys retain their base-layer behavior.
 
 ## One-time setup (sudo, not chezmoi-managed)
 
