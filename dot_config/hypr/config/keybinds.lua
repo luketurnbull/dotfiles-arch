@@ -27,6 +27,8 @@ hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(variables.noteEditor))
 -- Blender
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(variables.blender))
 
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("amane ipc call toggle-launcher"))
+
 --------------------------------------------------------
 -- Audio keybinds --------------------------------------
 --------------------------------------------------------
